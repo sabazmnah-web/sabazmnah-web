@@ -17,6 +17,11 @@
 
 </div>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabazmnah-web&layout=compact&theme=default" alt="Top Languages" />
+</p>
+
+
 ---
 ## 🌐 Open Knowledge
 
