@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Simplified Header (Removed the broken subtitle) -->
+<!-- Simplified Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Sabah%20Azman%20Nahian&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<!-- Fixed Typing Animation (Wider container, shorter text) -->
+<!-- Typing Animation (Removed the C, C++, Java & Python line) -->
 <a href="https://github.com/sabazmnah-web">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=700&lines=Student+%7C+Early-Career+Developer;Crafting+with+C%2C+C%2B%2B%2C+Java+%26+Python;Always+Learning%2C+Always+Improving" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=700&lines=Student+%7C+Early-Career+Developer;Always+Learning%2C+Always+Improving;Exploring+DSA+%26+Complexity+Theory" alt="Typing SVG" />
 </a>
 
 <!-- Profile Views + Followers + Focus -->
