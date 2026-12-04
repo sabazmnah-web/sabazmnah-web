@@ -22,8 +22,8 @@
 
 <div align="center">
   
-  ![Bengali Wiktionary](https://img.shields.io/badge/dynamic/json?url=https://xtools.wmflabs.org/api/user/simple_editcount/bn.wiktionary.org/YOUR_USERNAME&label=Bengali%20Wiktionary&query=$.live_edit_count&color=667eea&suffix=%20edits)
-  ![English Wiktionary](https://img.shields.io/badge/dynamic/json?url=https://xtools.wmflabs.org/api/user/simple_editcount/en.wiktionary.org/YOUR_USERNAME&label=English%20Wiktionary&query=$.live_edit_count&color=764ba2&suffix=%20edits)
+  ![Bengali Wiktionary](https://img.shields.io/badge/dynamic/json?url=https://xtools.wmflabs.org/api/user/simple_editcount/bn.wiktionary.org/Sabah_Azman_Nahean&label=Bengali%20Wiktionary&query=$.live_edit_count&color=667eea&suffix=%20edits)
+  ![English Wiktionary](https://img.shields.io/badge/dynamic/json?url=https://xtools.wmflabs.org/api/user/simple_editcount/en.wiktionary.org/Sabah_Azman_Nahean&label=English%20Wiktionary&query=$.live_edit_count&color=764ba2&suffix=%20edits)
 
 </div>
 
