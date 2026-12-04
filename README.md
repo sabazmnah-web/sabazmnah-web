@@ -27,7 +27,7 @@
 
 ```yaml
 name:        Sabah Azman Nahian
-role:        Student & Aspiring Software Engineer
+role: Student & Early-Career Developer · Learning by Building
 location:    Earth 🌍
 focus:       Data Structures · Algorithms · Complexity · OOP · Systems · ML
 languages:   [C, C++, Java, Python]
