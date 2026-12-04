@@ -31,19 +31,6 @@
 
 ```yaml
 name:        Sabah Azman Nahian
-role:        Student & Aspiring Software Engineer
-location:    Earth 🌍
-focus:       Data Structures · Algorithms · Complexity · OOP · Systems · ML
-languages:   [C, C++, Java, Python]
-mindset:     "Build thoughtfully. Learn relentlessly. Ship reliably."
-open_to:     Collaboration · Meaningful Projects · Open Source
-
----
-
-## 🧭 About Me
-
-```yaml
-name:        Sabah Azman Nahian
 role:        Student & Early-Career Developer · Learning by Building
 location:    Earth 🌍
 focus:       Data Structures · Algorithms · Complexity · OOP · Systems · ML
