@@ -40,3 +40,4 @@ languages:   [C, C++, Java, Python]
 expanding:   actively broadening my language & tooling repertoire
 mindset:     "Build thoughtfully. Learn relentlessly. Ship reliably."
 open_to:     Collaboration · Meaningful Projects · Open Source
+```
