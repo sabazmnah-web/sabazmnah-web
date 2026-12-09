@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=700&lines=Student+%7C+Early-Career+Developer;Always+Learning%2C+Always+Improving;Exploring+DSA+%26+Complexity+Theory" alt="Typing SVG" />
 </a>
 
-<!-- Profile Views + Followers + Focus -->
+<!-- Followers + Focus -->
 <img src="https://komarev.com/ghpvc/?username=sabazmnah-web&label=Profile%20Hits&color=667eea&style=for-the-badge" alt="Profile Hits"/>
 <a href="https://github.com/sabazmnah-web?tab=followers">
   <img src="https://img.shields.io/github/followers/sabazmnah-web?label=Followers&style=for-the-badge&color=764ba2&logo=github" alt="Followers"/>
@@ -16,11 +16,6 @@
 <img src="https://img.shields.io/badge/Focus-DSA%20%26%20ML-667eea?style=for-the-badge&logo=target" alt="Focus"/>
 
 </div>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabazmnah-web&layout=compact&theme=default" alt="Top Languages" />
-</p>
-
 
 ---
 ## 🌐 Open Knowledge
