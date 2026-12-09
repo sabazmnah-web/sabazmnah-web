@@ -28,7 +28,9 @@
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sabazmnah-web&theme=tokyo-night&hide_border=true)
+<a href="https://github-readme-activity-graph.vercel.app/graph?username=sabazmnah-web&theme=tokyo-night&hide_border=true">
+  Activity Graph
+</a>
 
 </div>
 
