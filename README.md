@@ -9,7 +9,6 @@
 </a>
 
 <!-- Followers + Focus -->
-<img src="https://komarev.com/ghpvc/?username=sabazmnah-web&label=Profile%20Hits&color=667eea&style=for-the-badge" alt="Profile Hits"/>
 <a href="https://github.com/sabazmnah-web?tab=followers">
   <img src="https://img.shields.io/github/followers/sabazmnah-web?label=Followers&style=for-the-badge&color=764ba2&logo=github" alt="Followers"/>
 </a>
