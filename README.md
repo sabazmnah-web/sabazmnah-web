@@ -24,6 +24,16 @@
 
 </div>
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sabazmnah-web&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabazmnah-web&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
 ## 🛠️ Technical Toolkit
 
 ### Programming Languages
