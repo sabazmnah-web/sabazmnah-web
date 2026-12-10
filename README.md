@@ -64,11 +64,23 @@
 
 ```yaml
 name:        Sabah Azman Nahian
-role:        Student & Early-Career Developer · Learning by Building
-location:    Earth 🌍
-focus:       Data Structures · Algorithms · Complexity · OOP · Systems · ML
+role:        CSE Student · Aspiring Software Developer
+location:    Bangladesh 🇧🇩
+
+interests:
+  - Software Development
+  - Data Structures & Algorithms
+  - Computational Complexity
+  - Systems & Software Architecture
+  - Machine Learning
+
 languages:   [C, C++, Java, Python, Lua]
-expanding:   actively broadening my language & tooling repertoire
-mindset:     "Build thoughtfully. Learn relentlessly. Ship reliably."
-open_to:     Collaboration · Meaningful Projects · Open Source
+learning:    Kotlin · Android Development
+
+philosophy:  "Build thoughtfully. Learn relentlessly. Ship reliably."
+
+open_to:
+  - Collaboration
+  - Meaningful Projects
+  - Open Source Contributions
 ```
