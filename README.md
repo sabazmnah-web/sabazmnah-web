@@ -89,9 +89,6 @@ open_to:
 
 ## 🌐 Open Knowledge & Contributions
 
-
-## 🌐 Open Knowledge & Contributions
-
 <div align="center">
 
 <p><i>Contributing to open knowledge across languages.</i></p>
@@ -108,20 +105,13 @@ open_to:
 
 <br/><br/>
 
+
 ### ✍️ Quora · Answers by Language
 
-<a href="YOUR_QUORA_PROFILE_URL">
-<img src="https://img.shields.io/badge/Bengali%20Answers-REPLACE_WITH_NUMBER-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Bengali Quora Answers"/>
+<a href="https://bn.quora.com/profile/Nahian-56">
+  <img src="https://img.shields.io/badge/Bengali%20Answers-COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Bengali Quora Answers"/>
 </a>
 
-<a href="YOUR_QUORA_PROFILE_URL">
-<img src="https://img.shields.io/badge/English%20Answers-REPLACE_WITH_NUMBER-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="English Quora Answers"/>
+<a href="https://www.quora.com/profile/Nahian-72">
+  <img src="https://img.shields.io/badge/English%20Answers-COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="English Quora Answers"/>
 </a>
-
-<br/><br/>
-
-<sub>
-Knowledge has no borders. Every contribution counts.
-</sub>
-
-</div>
