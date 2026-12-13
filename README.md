@@ -88,26 +88,38 @@ open_to:
 
 
 ---
+---
+
 ## 🌐 Open Knowledge & Contributions
 
-<div align="center">
+\<div align="center">
 
-### 📚 Wiktionary Contributions
+&#x20; \<p>
+&#x20;   \<i>Contributing to open knowledge, one entry and answer at a time.\</i>
+&#x20; \</p>
 
-<a href="https://bn.wiktionary.org/wiki/Special:Contributions/Sabah_Azman_Nahean">
-  <img src="https://img.shields.io/badge/Bengali%20Wiktionary-View%20Contributions-667eea?style=for-the-badge&logo=wikimedia-commons&logoColor=white" alt="Bengali Wiktionary"/>
-</a>
-<a href="https://en.wiktionary.org/wiki/Special:Contributions/Sabah_Azman_Nahean">
-  <img src="https://img.shields.io/badge/English%20Wiktionary-View%20Contributions-764ba2?style=for-the-badge&logo=wikimedia-commons&logoColor=white" alt="English Wiktionary"/>
-</a>
+&#x20; \<!-- WIKTIONARY -->
 
-### ✍️ Quora Answers
+&#x20; \<h3>📚 Wiktionary · Dictionary Contributions\</h3>
 
-<a href="YOUR_QUORA_PROFILE_URL">
-  <img src="https://img.shields.io/badge/Bengali%20Answers-YOUR_BENGALI_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Bengali Quora Answers"/>
-</a>
-<a href="YOUR_QUORA_PROFILE_URL">
-  <img src="https://img.shields.io/badge/English%20Answers-YOUR_ENGLISH_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="English Quora Answers"/>
-</a>
+&#x20; \<a href="[https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">     \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D&label=Bengali%20Entries&style=for-the-badge&logo=wikimedia-commons&logoColor=white&color=667eea](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive\&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D\&label=Bengali%20Entries\&style=for-the-badge\&logo=wikimedia-commons\&logoColor=white\&color=667eea)" alt="Bengali Wiktionary Entries"/>   \</a>   \&nbsp;   \<a href="[https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">     \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D&label=English%20Entries&style=for-the-badge&logo=wikimedia-commons&logoColor=white&color=764ba2](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive\&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D\&label=English%20Entries\&style=for-the-badge\&logo=wikimedia-commons\&logoColor=white\&color=764ba2)" alt="English Wiktionary Entries"/>   \</a>
 
-</div>
+\<br/>\<br/>
+
+&#x20; \<!-- QUORA -->
+
+&#x20; \<h3>✍️ Quora · Language Contributions\</h3>
+
+&#x20; \<a href="YOUR_QUORA_PROFILE_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/Bengali%20Answers-BENGALI_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white](https://img.shields.io/badge/Bengali%20Answers-BENGALI_COUNT-B92B27?style=for-the-badge\&logo=quora\&logoColor=white)" alt="Bengali Quora Answers"/>
+&#x20; \</a>
+&#x20; \&nbsp;
+&#x20; \<a href="YOUR_QUORA_PROFILE_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/English%20Answers-ENGLISH_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white](https://img.shields.io/badge/English%20Answers-ENGLISH_COUNT-B92B27?style=for-the-badge\&logo=quora\&logoColor=white)" alt="English Quora Answers"/>
+&#x20; \</a>
+
+\<br/>\<br/>
+
+&#x20; \<sub>     📖 Wikimedia Contributions \&nbsp; • \&nbsp; 🌍 Multilingual Knowledge Sharing   \</sub>
+
+\</div>
