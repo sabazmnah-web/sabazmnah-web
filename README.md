@@ -94,17 +94,20 @@ open_to:
 
 ### 📚 Wiktionary Contributions
 
-![Bengali Wiktionary](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&label=Bengali%20Entries&query=$.live_page_count&style=for-the-badge&color=667eea)
-
-![English Wiktionary](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&label=English%20Entries&query=$.live_page_count&style=for-the-badge&color=764ba2)
-
+<a href="https://bn.wiktionary.org/wiki/Special:Contributions/Sabah_Azman_Nahean">
+  <img src="https://img.shields.io/badge/Bengali%20Wiktionary-View%20Contributions-667eea?style=for-the-badge&logo=wikimedia-commons&logoColor=white" alt="Bengali Wiktionary"/>
 </a>
-
+<a href="https://en.wiktionary.org/wiki/Special:Contributions/Sabah_Azman_Nahean">
+  <img src="https://img.shields.io/badge/English%20Wiktionary-View%20Contributions-764ba2?style=for-the-badge&logo=wikimedia-commons&logoColor=white" alt="English Wiktionary"/>
+</a>
 
 ### ✍️ Quora Answers
 
-![Bengali Answers](https://img.shields.io/badge/Bengali%20Answers-COUNT-B92B27?style=for-the-badge&logo=quora)
-
-![English Answers](https://img.shields.io/badge/English%20Answers-COUNT-B92B27?style=for-the-badge&logo=quora)
+<a href="YOUR_QUORA_PROFILE_URL">
+  <img src="https://img.shields.io/badge/Bengali%20Answers-YOUR_BENGALI_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Bengali Quora Answers"/>
+</a>
+<a href="YOUR_QUORA_PROFILE_URL">
+  <img src="https://img.shields.io/badge/English%20Answers-YOUR_ENGLISH_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="English Quora Answers"/>
+</a>
 
 </div>
