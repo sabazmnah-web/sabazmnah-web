@@ -94,18 +94,17 @@ open_to:
 
 ### 📚 Wiktionary Contributions
 
-<a href="https://bn.wiktionary.org/wiki/Special:Contributions/Sabah_Azman_Nahean">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmflabs.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&label=Bengali%20Wiktionary%20Entries&query=$.live_page_count&color=667eea&style=for-the-badge&logo=wikimedia-commons" alt="Bengali Wiktionary Entries"/>
+![Bengali Wiktionary](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&label=Bengali%20Entries&query=$.live_page_count&style=for-the-badge&color=667eea)
+
+![English Wiktionary](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&label=English%20Entries&query=$.live_page_count&style=for-the-badge&color=764ba2)
+
 </a>
 
-<a href="https://en.wiktionary.org/wiki/Special:Contributions/Sabah_Azman_Nahean">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmflabs.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&label=English%20Wiktionary%20Entries&query=$.live_page_count&color=764ba2&style=for-the-badge&logo=wikimedia-commons" alt="English Wiktionary Entries"/>
-</a>
 
-### ✍️ Quora Contributions
+### ✍️ Quora Answers
 
-<a href="https://www.quora.com/profile/Sabah-Azman-Nahian">
-  <img src="https://img.shields.io/badge/Quora-Answers%20Across%20Languages-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora Answers"/>
-</a>
+![Bengali Answers](https://img.shields.io/badge/Bengali%20Answers-COUNT-B92B27?style=for-the-badge&logo=quora)
+
+![English Answers](https://img.shields.io/badge/English%20Answers-COUNT-B92B27?style=for-the-badge&logo=quora)
 
 </div>
