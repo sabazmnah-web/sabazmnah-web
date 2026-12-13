@@ -85,41 +85,63 @@ open_to:
   - Meaningful Projects
   - Open Source Contributions
 ```
-
-
----
 ---
 
 ## 🌐 Open Knowledge & Contributions
 
 \<div align="center">
 
-&#x20; \<p>
-&#x20;   \<i>Contributing to open knowledge, one entry and answer at a time.\</i>
-&#x20; \</p>
+\<!-- Section introduction -->
 
-&#x20; \<!-- WIKTIONARY -->
+\<p>   \<i>Contributing to free knowledge, one word and one answer at a time.\</i> \</p>
 
-&#x20; \<h3>📚 Wiktionary · Dictionary Contributions\</h3>
+\<!-- ================= WIKTIONARY ================= -->
 
-&#x20; \<a href="[https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">     \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D&label=Bengali%20Entries&style=for-the-badge&logo=wikimedia-commons&logoColor=white&color=667eea](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive\&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D\&label=Bengali%20Entries\&style=for-the-badge\&logo=wikimedia-commons\&logoColor=white\&color=667eea)" alt="Bengali Wiktionary Entries"/>   \</a>   \&nbsp;   \<a href="[https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">     \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D&label=English%20Entries&style=for-the-badge&logo=wikimedia-commons&logoColor=white&color=764ba2](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive\&query=%24%5B%27counts%27%5D%5B%270%27%5D%5B%27count%27%5D\&label=English%20Entries\&style=for-the-badge\&logo=wikimedia-commons\&logoColor=white\&color=764ba2)" alt="English Wiktionary Entries"/>   \</a>
+\<h3>📚 Wiktionary Contributions\</h3>
 
-\<br/>\<br/>
+\<a href="[https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&query=%24.counts.0.count&label=Bengali%20Entries%20Created&style=for-the-badge&logo=wikimedia-commons&logoColor=white&color=667eea](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fbn.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive\&query=%24.counts.0.count\&label=Bengali%20Entries%20Created\&style=for-the-badge\&logo=wikimedia-commons\&logoColor=white\&color=667eea)" alt="Bengali Wiktionary Entries"/>
+\</a>
 
-&#x20; \<!-- QUORA -->
+\<a href="[https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive&query=%24.counts.0.count&label=English%20Entries%20Created&style=for-the-badge&logo=wikimedia-commons&logoColor=white&color=764ba2](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fxtools.wmcloud.org%2Fapi%2Fuser%2Fpages_count%2Fen.wiktionary.org%2FSabah_Azman_Nahean%2F0%2Fnoredirects%2Flive\&query=%24.counts.0.count\&label=English%20Entries%20Created\&style=for-the-badge\&logo=wikimedia-commons\&logoColor=white\&color=764ba2)" alt="English Wiktionary Entries"/>
+\</a>
 
-&#x20; \<h3>✍️ Quora · Language Contributions\</h3>
+\<br/>
 
-&#x20; \<a href="YOUR_QUORA_PROFILE_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/Bengali%20Answers-BENGALI_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white](https://img.shields.io/badge/Bengali%20Answers-BENGALI_COUNT-B92B27?style=for-the-badge\&logo=quora\&logoColor=white)" alt="Bengali Quora Answers"/>
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="YOUR_QUORA_PROFILE_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/English%20Answers-ENGLISH_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white](https://img.shields.io/badge/English%20Answers-ENGLISH_COUNT-B92B27?style=for-the-badge\&logo=quora\&logoColor=white)" alt="English Quora Answers"/>
-&#x20; \</a>
+\<a href="[https://xtools.wmcloud.org/pages/en.wiktionary.org/Sabah_Azman_Nahean](https://xtools.wmcloud.org/pages/en.wiktionary.org/Sabah_Azman_Nahean)">   \<sub>View Wikimedia contribution statistics\</sub> \</a>
 
 \<br/>\<br/>
 
-&#x20; \<sub>     📖 Wikimedia Contributions \&nbsp; • \&nbsp; 🌍 Multilingual Knowledge Sharing   \</sub>
+\<!-- ================= QUORA ================= -->
+
+\<h3>✍️ Quora Contributions\</h3>
+
+\<a href="YOUR_QUORA_PROFILE_URL">
+&#x20; \<img src="[https://img.shields.io/badge/Bengali%20Answers-ADD_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white](https://img.shields.io/badge/Bengali%20Answers-ADD_COUNT-B92B27?style=for-the-badge\&logo=quora\&logoColor=white)" alt="Bengali Quora Answers"/>
+\</a>
+
+\<a href="YOUR_QUORA_PROFILE_URL">
+&#x20; \<img src="[https://img.shields.io/badge/English%20Answers-ADD_COUNT-B92B27?style=for-the-badge&logo=quora&logoColor=white](https://img.shields.io/badge/English%20Answers-ADD_COUNT-B92B27?style=for-the-badge\&logo=quora\&logoColor=white)" alt="English Quora Answers"/>
+\</a>
+
+\<br/>\<br/>
+
+\<!-- ================= CONTRIBUTION LINKS ================= -->
+
+\<a href="[https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://bn.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">Bengali Wiktionary\</a>
+  •  
+\<a href="[https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean](https://en.wiktionary.org/wiki/Special\:Contributions/Sabah_Azman_Nahean)">English Wiktionary\</a>
+
+\<br/>
+
+\<a href="YOUR_QUORA_PROFILE_URL">Quora Profile\</a>
+
+\<br/>\<br/>
+
+\<sub>
+&#x20; Building knowledge across languages.
+&#x20; Supporting open access to information.
+\</sub>
 
 \</div>
