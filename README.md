@@ -12,22 +12,16 @@
 
 ## 👨‍💻 A Little About the Human Behind the Code
 
-I'm a CSE student from Bangladesh who enjoys programming, exploring technology, solving problems, and occasionally questioning why a perfectly reasonable piece of code refuses to work.
+I'm a CSE student from Bangladesh who enjoys programming, exploring technology, solving problems, and occasionally questioning why a perfectly reasonable piece of code refuses to work. I spend my time learning different programming languages, experimenting with software projects, exploring algorithms, and contributing to open knowledge. Apparently, collecting interests is easier than mastering all of them. I'm working on that. I believe programming is 10% writing code, 20% understanding the problem, and 70% wondering why it worked yesterday but doesn't work today. The percentages are scientifically unverified, but emotionally accurate. I'm not here pretending to know everything. I'm here to learn, build, experiment, make mistakes, fix them, and occasionally create entirely new mistakes while fixing the old ones.
 
-I spend my time learning different programming languages, experimenting with software projects, exploring algorithms, and contributing to open knowledge. Apparently, collecting interests is easier than mastering all of them. I'm working on that.
-
-I believe programming is 10% writing code, 20% understanding the problem, and 70% wondering why it worked yesterday but doesn't work today. The percentages are scientifically unverified, but emotionally accurate.
-
-I'm not here pretending to know everything. I'm here to learn, build, experiment, make mistakes, fix them, and occasionally create entirely new mistakes while fixing the old ones.
-
-**A few things worth knowing:**
+A few things worth knowing:
 - I enjoy understanding how things work, sometimes more than actually using them.
 - I like clean code, logical thinking, and well-organised documentation.
 - I believe every complicated problem deserves a simpler explanation.
 - My projects are works in progress. Much like their developer.
 - I occasionally debug my code and discover that the bug was my assumption all along.
 
-*Still compiling knowledge, debugging ideas, and upgrading the human behind the keyboard.* 💻
+*Still compiling knowledge, debugging ideas, and upgrading the human behind the keyboard. 💻*
 
 <br/>
 
